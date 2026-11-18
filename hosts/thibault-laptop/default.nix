@@ -41,6 +41,23 @@ in
     stylix.enable = true;
     users.enable = true;
   };
+
+  # upstream theme.nix aliases every font category to Iosevka Term SS08,
+  # which wrecks document/browser text systemwide — restore normal fonts
+  stylix.fonts = {
+    sansSerif = lib.mkForce {
+      package = pkgs.dejavu_fonts;
+      name = "DejaVu Sans";
+    };
+    serif = lib.mkForce {
+      package = pkgs.dejavu_fonts;
+      name = "DejaVu Serif";
+    };
+    emoji = lib.mkForce {
+      package = pkgs.noto-fonts-color-emoji;
+      name = "Noto Color Emoji";
+    };
+  };
   networking = {
     enable = true;
     firewall = {

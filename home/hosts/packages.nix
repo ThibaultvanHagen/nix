@@ -13,6 +13,8 @@ with pkgs;
   htop
   jq
   krita
+  # Calibri-metric font so Office documents render correctly
+  carlito
   libreoffice
   nixfmt-rfc-style
   nmap
