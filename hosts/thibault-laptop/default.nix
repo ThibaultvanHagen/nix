@@ -21,6 +21,7 @@ in
       device = "/dev/nvme0n1";
     })
     ./gnome-50-compat.nix
+    ./eduroam.nix
   ];
 
   inherit (meta) host;
